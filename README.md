@@ -2,6 +2,8 @@
 
 A deep learning project covering multi-label image classification, semantic segmentation, and a from-scratch PCA implementation for image compression — built as part of a Machine Learning for Data Science course assignment.
 
+> **Coursework note:** This project was done as **Assignment 2** for the course **DS 216: Machine Learning for Data Science**, taught by **Prof. Vaanathi Sundaresan**, at the **Indian Institute of Science (IISc), Bengaluru**.
+
 ## Overview
 
 This project has three main parts:
@@ -51,4 +53,4 @@ To confirm that the segmentation improvements were real (and not due to random c
 ## Author
 
 **Satyajeet Kumar**  
-Machine Learning for Data Science — Assignment 2
+DS 216: Machine Learning for Data Science (Prof. Vaanathi Sundaresan), IISc Bengaluru — Assignment 2
